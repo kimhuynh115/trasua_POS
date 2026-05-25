@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartTea POS</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="topbar">
+    <h1>🧋 SmartTea POS</h1>
+    <nav>
+      <button onclick="showPage('customer')">Khách hàng</button>
+      <button onclick="showPage('staff')">Nhân viên</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="customer" class="page active">
+      <h2>Menu khách hàng</h2>
+      <div id="productGrid"></div>
+
+      <div class="cart">
+        <h3>Giỏ hàng</h3>
+        <div id="cartItems"></div>
+        <button onclick="placeOrder()">Đặt món</button>
+      </div>
+    </section>
+
+    <section id="staff" class="page">
+      <h2>Đơn hàng nhân viên</h2>
+      <div id="staffOrders"></div>
+    </section>
+
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
